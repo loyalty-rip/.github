@@ -1,4 +1,5 @@
 # loyalty.rip 👻
 Own your digital identity. Effortlessly.
 
-![3dimagetest](https://github.com/user-attachments/assets/97d3ac6f-38d7-4951-83ba-3dea2c96ac36)
+<img width="1280" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/8ec1e28e-24e0-46eb-8694-ebf17368ff81" />
+
